@@ -22,12 +22,12 @@ window.PROJECTS = [
     id: "billboard-multimodal",
     title: "Billboard TOP 200 멀티모달 감정분석",
     status: "진행중",                       // 진행중 / 계획 / 완료 / 보류
-    progress: 45,                            // 0–100 (없애려면 줄 삭제)
+    progress: 90,                            // 0–100 (없애려면 줄 삭제)
     started: "2025-09",
     role: "석사학위논문 (단독 연구)",
-    collaborators: "지도교수 ○○○",
+    collaborators: "지도교수 문성민",
     stack: ["Python", "pandas", "HuggingFace Transformers", "CLIP", "statsmodels"],
-    summary: "1963년부터 현재까지 Billboard 200 앨범의 가사·트랙 메타데이터·커버 이미지를 수집하여 텍스트 감정과 시각 감정의 시계열 정렬도를 분석한다.",
+    summary: "1967년부터 2025년까지 Billboard 200 앨범의 가사·트랙 메타데이터·커버 이미지를 수집하여 텍스트 감정과 색채 감정의 유사도를 분석한 후 .",
     cover: "",                               // images/projects/파일명.png
     repo: "https://github.com/아이디/billboard-multimodal",
     url: "",
